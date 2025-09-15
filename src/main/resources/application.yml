@@ -1,0 +1,18 @@
+## YAML Template.
+---
+spring:
+  application:
+    name: app-service
+  datasource:
+    driver-class-name: "org.postgresql.Driver"
+    name: "your_dbname"
+    username: your_username
+    password: your_password
+    url: "jdbc:postgresql://host:port/your_dbname"
+  jpa:
+    hibernate.ddl-auto: update
+  main:
+    allow-circular-references: true
+
+server:
+  port: 8080
